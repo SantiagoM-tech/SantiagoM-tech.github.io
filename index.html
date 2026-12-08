@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Santiago Martins | IT Technician &amp; TGEI Student</title>
+  <meta name="description" content="Portfólio de Santiago Martins, estudante de Técnico de Gestão de Equipamentos Informáticos: projetos, competências e formação.">
+  <meta name="author" content="Santiago Martins">
+  <meta name="theme-color" content="#0f1724">
+  <link rel="canonical" href="https://santiagom-tech.github.io/">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Santiago Martins | IT Technician &amp; TGEI Student">
+  <meta property="og:description" content="Portfólio de Santiago Martins: projetos, competências e formação em informática.">
+  <meta property="og:url" content="https://santiagom-tech.github.io/">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Santiago Martins",
+    "url": "https://santiagom-tech.github.io/",
+    "sameAs": ["https://github.com/SantiagoM-tech"]
+  }
+  </script>
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Saltar para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#home">Santiago Martins</a>
+
+      <nav id="nav" class="nav" aria-label="Principal" data-i18n-label="nav.label">
+        <a href="#about" data-i18n="nav.about">Sobre mim</a>
+        <a href="#skills" data-i18n="nav.skills">Competências</a>
+        <a href="#projects" data-i18n="nav.projects">Projetos</a>
+        <a href="#education" data-i18n="nav.education">Formação</a>
+        <a href="#contact" data-i18n="nav.contact">Contacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <button id="lang-toggle" class="lang-toggle" type="button" aria-label="Switch to English">
+          <span data-lang="pt">PT</span>
+          <span data-lang="en">EN</span>
+        </button>
+        <button id="menu-toggle" class="menu-toggle" type="button" aria-controls="nav" aria-expanded="false" aria-label="Menu">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section id="home" class="hero container">
+      <div class="hero-text">
+        <h1>Santiago Martins</h1>
+        <p class="hero-role">IT Technician | TGEI Student</p>
+        <p class="hero-intro" data-i18n="hero.intro">Estudo Gestão de Equipamentos Informáticos. Gosto de perceber como as máquinas funcionam, descobrir porque falham e pô-las a trabalhar.</p>
+        <div class="actions">
+          <a class="button button-primary" href="#projects" data-i18n="hero.projects">Ver projetos</a>
+          <a class="button" href="#contact" data-i18n="hero.contact">Contactar</a>
+        </div>
+        <ul class="inline-links" data-contacts="inline"></ul>
+      </div>
+
+      <!-- Elemento principal: ficha de equipamento -->
+      <aside class="spec" aria-labelledby="spec-title">
+        <div class="spec-head">
+          <h2 id="spec-title" data-i18n="spec.title">Ficha técnica</h2>
+          <span class="led" aria-hidden="true"></span>
+        </div>
+        <dl>
+          <div><dt data-i18n="spec.course">Curso</dt><dd>TGEI</dd></div>
+          <div><dt data-i18n="spec.school">Escola</dt><dd>Escola Técnica e Profissional do Ribatejo</dd></div>
+          <div><dt data-i18n="spec.area">Área</dt><dd data-i18n="spec.areaValue">Informática e Tecnologia</dd></div>
+          <div><dt data-i18n="spec.status">Estado</dt><dd data-i18n="spec.statusValue">Estudante, formação em curso</dd></div>
+          <div><dt>GitHub</dt><dd><a href="https://github.com/SantiagoM-tech" target="_blank" rel="noopener">SantiagoM-tech</a></dd></div>
+        </dl>
+      </aside>
+    </section>
+
+    <section id="about" class="section container split" aria-labelledby="about-title">
+      <h2 id="about-title" data-i18n="about.title">Sobre mim</h2>
+      <div class="prose reveal">
+        <p data-i18n="about.p1">A informática interessa-me tanto por dentro como por fora: o hardware que se monta e repara, e o software que lhe dá utilidade.</p>
+        <p data-i18n="about.p2">Gosto de resolver problemas com método: observar o que acontece, testar uma hipótese de cada vez e perceber a causa antes de dar o assunto por encerrado.</p>
+        <p data-i18n="about.p3">Estou em formação e encaro a aprendizagem como um processo contínuo. Este portfólio acompanha essa evolução e vai crescendo com os meus projetos.</p>
+      </div>
+    </section>
+
+    <section id="skills" class="section container split" aria-labelledby="skills-title">
+      <div>
+        <h2 id="skills-title" data-i18n="skills.title">Competências</h2>
+        <ul class="legend">
+          <li><span class="dot dot-project" aria-hidden="true"></span><span data-i18n="skills.withProject">Com projeto neste portfólio</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span data-i18n="skills.interest">Área de interesse</span></li>
+        </ul>
+      </div>
+      <ul id="skills-list" class="skills reveal"></ul>
+    </section>
+
+    <section id="projects" class="section container" aria-labelledby="projects-title">
+      <h2 id="projects-title" data-i18n="projects.title">Projetos</h2>
+      <p class="section-intro" data-i18n="projects.intro">Trabalhos e experiências que estou a organizar e documentar.</p>
+      <div id="projects-list" class="projects"></div>
+      <noscript><p>Ativa o JavaScript para ver os projetos, ou visita <a href="https://github.com/SantiagoM-tech">o meu GitHub</a>.</p></noscript>
+    </section>
+
+    <section id="education" class="section container split" aria-labelledby="education-title">
+      <h2 id="education-title" data-i18n="education.title">Formação</h2>
+      <article class="education reveal">
+        <p class="badge" data-i18n="education.status">Em curso</p>
+        <h3 data-i18n="education.course">Técnico de Gestão de Equipamentos Informáticos (TGEI)</h3>
+        <p>Escola Técnica e Profissional do Ribatejo</p>
+      </article>
+    </section>
+
+    <section id="contact" class="section container split" aria-labelledby="contact-title">
+      <h2 id="contact-title" data-i18n="contact.title">Contacto</h2>
+      <div class="reveal">
+        <p class="section-intro" data-i18n="contact.intro">Tens uma oportunidade, uma pergunta ou uma ideia para um projeto? Fala comigo.</p>
+        <ul class="contacts" data-contacts="full"></ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year">2026</span> Santiago Martins</p>
+      <a href="#home" data-i18n="footer.top">Voltar ao topo</a>
+    </div>
+  </footer>
+
+  <!-- A ordem importa: dados, traduções e só depois a lógica -->
+  <script src="js/config.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
