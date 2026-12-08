@@ -10,7 +10,7 @@ Portfólio pessoal de Santiago Martins, estudante de Técnico de Gestão de Equi
 - Design escuro e responsivo
 - Navegação por teclado e respeito pela preferência de movimento reduzido
 - SEO básico (meta descrição, Open Graph e dados estruturados)
-- HTML, CSS e JavaScript puros, sem dependências nem compilação
+- HTML, CSS e JavaScript puros, sem dependências nem compilação (tipos de letra IBM Plex carregados do Google Fonts)
 
 ## Estrutura
 
@@ -28,7 +28,6 @@ Portfólio pessoal de Santiago Martins, estudante de Técnico de Gestão de Equi
     ├── favicon.svg
     └── projects/       Imagens dos projetos
         ├── portugol.svg
-        ├── qucs.svg
         └── virtual-machines.svg
 ```
 
