@@ -9,12 +9,13 @@ const CONTACTS = {
   linkedin: ""   // endereço completo do teu perfil, a começar por https://
 };
 
-// Competências técnicas. featured: true = área em destaque.
+// Competências técnicas.
+// featured: true = cartão em destaque; false = lista "Conhecimentos complementares".
 const SKILLS = [
   {
-    name: { pt: "Comunicação de dados", en: "Data communications" },
-    text: { pt: "Como a informação circula entre equipamentos: redes, ligações e protocolos.",
-            en: "How information moves between devices: networks, connections and protocols." },
+    name: { pt: "Hardware e componentes", en: "Hardware and components" },
+    text: { pt: "Conhecer os componentes de um computador, a sua função e compatibilidade.",
+            en: "Knowing the parts of a computer, what they do and how they fit together." },
     tools: [], featured: true
   },
   {
@@ -24,28 +25,28 @@ const SKILLS = [
     tools: [], featured: true
   },
   {
-    name: { pt: "Sistemas Digitais e Arquitetura de Computadores (SDAC)", en: "Digital Systems and Computer Architecture (SDAC)" },
-    text: { pt: "Os fundamentos digitais e a forma como um computador está organizado por dentro.",
-            en: "Digital fundamentals and how a computer is organised internally." },
-    tools: [], featured: true
-  },
-  {
     name: { pt: "Diagnóstico e resolução de problemas", en: "Troubleshooting" },
     text: { pt: "Identificar a causa de uma avaria ou erro e testar soluções passo a passo.",
             en: "Finding the cause of a fault or error and testing solutions step by step." },
-    tools: [], featured: false
+    tools: [], featured: true
   },
   {
-    name: { pt: "Sistemas operativos e virtualização", en: "Operating systems and virtualisation" },
-    text: { pt: "Instalar, configurar e experimentar sistemas em máquinas virtuais.",
-            en: "Installing, configuring and exploring systems in virtual machines." },
+    name: { pt: "Sistemas operativos", en: "Operating systems" },
+    text: { pt: "Instalar e configurar sistemas operativos.",
+            en: "Installing and configuring operating systems." },
+    tools: [], featured: true
+  },
+  {
+    name: { pt: "Comunicação de dados", en: "Data communications" },
+    text: { pt: "Como a informação circula entre equipamentos: redes, ligações e protocolos.",
+            en: "How information moves between devices: networks, connections and protocols." },
+    tools: [], featured: true
+  },
+  {
+    name: { pt: "Máquinas virtuais", en: "Virtual machines" },
+    text: { pt: "Experiência prática com o VirtualBox, onde instalei e experimentei vários sistemas operativos.",
+            en: "Hands-on experience with VirtualBox, where I installed and explored several operating systems." },
     tools: ["VirtualBox", "Linux Mint", "Ubuntu", "Kali Linux", "Windows XP"], featured: false
-  },
-  {
-    name: { pt: "Hardware e componentes", en: "Hardware and components" },
-    text: { pt: "Conhecer os componentes de um computador, a sua função e compatibilidade.",
-            en: "Knowing the parts of a computer, what they do and how they fit together." },
-    tools: [], featured: false
   },
   {
     name: { pt: "Programação", en: "Programming" },
@@ -66,32 +67,14 @@ const SKILLS = [
 // wide: true = ocupa a largura toda.
 const PROJECTS = [
   {
-    name: { pt: "Máquinas virtuais e sistemas operativos", en: "Virtual machines and operating systems" },
-    text: { pt: "Experiência prática de aprendizagem: usei o VirtualBox para instalar, configurar e experimentar Linux Mint, Ubuntu, Kali Linux, Windows XP e outros sistemas.",
-            en: "Hands-on learning: I used VirtualBox to install, configure and explore Linux Mint, Ubuntu, Kali Linux, Windows XP and other systems." },
-    tech: ["VirtualBox", "Linux Mint", "Ubuntu", "Kali Linux", "Windows XP"],
-    image: "assets/projects/virtual-machines.svg",
-    repo: "",
-    status: "practice",
-    wide: true
-  },
-  {
     name: { pt: "Projetos em Portugol", en: "Portugol projects" },
     text: { pt: "Exercícios e programas em Portugol para treinar lógica e construir algoritmos.",
             en: "Exercises and programs in Portugol, a Portuguese-language pseudocode, to practise logic and algorithm design." },
     tech: ["Portugol"],
     image: "assets/projects/portugol.svg",
     repo: "",
-    status: "preparing"
-  },
-  {
-    name: { pt: "Simulação de circuitos", en: "Circuit simulation" },
-    text: { pt: "Exercícios introdutórios de simulação no Qucs-S, numa área em que ainda estou a aprender o essencial.",
-            en: "Introductory simulation exercises in Qucs-S, in an area where I am still learning the basics." },
-    tech: ["Qucs-S"],
-    image: "assets/projects/qucs.svg",
-    repo: "",
-    status: "preparing"
+    status: "preparing",
+    wide: true
   }
 ];
 

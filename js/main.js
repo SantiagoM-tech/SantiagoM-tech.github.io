@@ -24,23 +24,14 @@ function tagList(items) {
 
 /* ---------- Componentes ---------- */
 function renderSkills(lang) {
-  const t = TRANSLATIONS[lang];
-  const items = SKILLS.map((skill) => {
-    const item = el("li", skill.featured ? "skill featured" : "skill");
-    const title = el("h3");
-    const dot = el("span", skill.featured ? "dot dot-featured" : "dot");
-    dot.setAttribute("role", "img");
-    dot.setAttribute("aria-label", t[skill.featured ? "skills.featured" : "skills.other"]);
-    title.append(dot, skill.name[lang]);
-
-    const body = el("div");
-    body.append(el("p", "", skill.text[lang]));
-    if (skill.tools.length) body.append(tagList(skill.tools));
-
-    item.append(title, body);
+  const build = (skill) => {
+    const item = el("li", skill.featured ? "skill-card" : "skill-row");
+    item.append(el(skill.featured ? "h3" : "h4", "", skill.name[lang]), el("p", "", skill.text[lang]));
+    if (skill.tools.length) item.append(tagList(skill.tools));
     return item;
-  });
-  document.getElementById("skills-list").replaceChildren(...items);
+  };
+  document.getElementById("skills-featured").replaceChildren(...SKILLS.filter((s) => s.featured).map(build));
+  document.getElementById("skills-other").replaceChildren(...SKILLS.filter((s) => !s.featured).map(build));
 }
 
 function renderProjects(lang) {
@@ -74,7 +65,7 @@ function renderProjects(lang) {
 function renderSoftSkills(lang) {
   const items = SOFT_SKILLS.map((skill) => {
     const item = el("li");
-    item.append(el("h3", "", skill.name[lang]), el("p", "", skill.text[lang]));
+    item.append(el("h4", "", skill.name[lang]), el("p", "", skill.text[lang]));
     return item;
   });
   document.getElementById("soft-list").replaceChildren(...items);
@@ -104,6 +95,7 @@ const langButton = document.getElementById("lang-toggle");
 function setLanguage(lang) {
   const t = TRANSLATIONS[lang];
   document.documentElement.lang = lang === "pt" ? "pt-PT" : "en";
+  document.title = t["meta.title"];
   document.querySelector('meta[name="description"]').content = t["meta.description"];
 
   document.querySelectorAll("[data-i18n]").forEach((node) => {
