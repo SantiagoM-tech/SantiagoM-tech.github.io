@@ -4,14 +4,14 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Santiago Martins | IT Technician &amp; TGEI Student</title>
-  <meta name="description" content="Portfólio de Santiago Martins, estudante de Técnico de Gestão de Equipamentos Informáticos: projetos, competências e formação.">
+  <meta name="description" content="Portfólio de Santiago Martins, estudante de Técnico de Gestão de Equipamentos Informáticos: competências técnicas e pessoais, projetos e formação.">
   <meta name="author" content="Santiago Martins">
   <meta name="theme-color" content="#0f1724">
   <link rel="canonical" href="https://santiagom-tech.github.io/">
 
   <meta property="og:type" content="website">
   <meta property="og:title" content="Santiago Martins | IT Technician &amp; TGEI Student">
-  <meta property="og:description" content="Portfólio de Santiago Martins: projetos, competências e formação em informática.">
+  <meta property="og:description" content="Portfólio de Santiago Martins: competências, projetos e formação em informática.">
   <meta property="og:url" content="https://santiagom-tech.github.io/">
 
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
@@ -36,10 +36,12 @@
       <a class="brand" href="#home">Santiago Martins</a>
 
       <nav id="nav" class="nav" aria-label="Principal" data-i18n-label="nav.label">
+        <a href="#home" data-i18n="nav.home">Início</a>
         <a href="#about" data-i18n="nav.about">Sobre mim</a>
         <a href="#skills" data-i18n="nav.skills">Competências</a>
         <a href="#projects" data-i18n="nav.projects">Projetos</a>
         <a href="#education" data-i18n="nav.education">Formação</a>
+        <a href="#soft-skills" data-i18n="nav.soft">Competências pessoais</a>
         <a href="#contact" data-i18n="nav.contact">Contacto</a>
       </nav>
 
@@ -60,7 +62,7 @@
       <div class="hero-text">
         <h1>Santiago Martins</h1>
         <p class="hero-role">IT Technician | TGEI Student</p>
-        <p class="hero-intro" data-i18n="hero.intro">Estudo Gestão de Equipamentos Informáticos. Gosto de perceber como as máquinas funcionam, descobrir porque falham e pô-las a trabalhar.</p>
+        <p class="hero-intro" data-i18n="hero.intro">Estudo Gestão de Equipamentos Informáticos. Tenho um interesse genuíno pela área, gosto de resolver problemas e quero continuar a evoluir.</p>
         <div class="actions">
           <a class="button button-primary" href="#projects" data-i18n="hero.projects">Ver projetos</a>
           <a class="button" href="#contact" data-i18n="hero.contact">Contactar</a>
@@ -85,20 +87,24 @@
     </section>
 
     <section id="about" class="section container split" aria-labelledby="about-title">
-      <h2 id="about-title" data-i18n="about.title">Sobre mim</h2>
+      <div>
+        <h2 id="about-title" data-i18n="about.title">Sobre mim</h2>
+        <p class="section-intro" data-i18n="about.intro">Quem sou e o que me motiva.</p>
+      </div>
       <div class="prose reveal">
-        <p data-i18n="about.p1">A informática interessa-me tanto por dentro como por fora: o hardware que se monta e repara, e o software que lhe dá utilidade.</p>
-        <p data-i18n="about.p2">Gosto de resolver problemas com método: observar o que acontece, testar uma hipótese de cada vez e perceber a causa antes de dar o assunto por encerrado.</p>
-        <p data-i18n="about.p3">Estou em formação e encaro a aprendizagem como um processo contínuo. Este portfólio acompanha essa evolução e vai crescendo com os meus projetos.</p>
+        <p data-i18n="about.p1">Sou estudante de informática e interesso-me por perceber como os equipamentos funcionam, se ligam entre si e se mantêm operacionais.</p>
+        <p data-i18n="about.p2">Gosto de resolver problemas com método: observar o que acontece, testar uma hipótese de cada vez e perceber a causa.</p>
+        <p data-i18n="about.p3">Comunico com facilidade, gosto de trabalhar com outras pessoas e quero continuar a desenvolver as minhas competências.</p>
       </div>
     </section>
 
     <section id="skills" class="section container split" aria-labelledby="skills-title">
       <div>
         <h2 id="skills-title" data-i18n="skills.title">Competências</h2>
+        <p class="section-intro" data-i18n="skills.intro">Áreas técnicas que estou a desenvolver.</p>
         <ul class="legend">
-          <li><span class="dot dot-project" aria-hidden="true"></span><span data-i18n="skills.withProject">Com projeto neste portfólio</span></li>
-          <li><span class="dot" aria-hidden="true"></span><span data-i18n="skills.interest">Área de interesse</span></li>
+          <li><span class="dot dot-featured" aria-hidden="true"></span><span data-i18n="skills.featured">Área em destaque</span></li>
+          <li><span class="dot" aria-hidden="true"></span><span data-i18n="skills.other">Outra área</span></li>
         </ul>
       </div>
       <ul id="skills-list" class="skills reveal"></ul>
@@ -106,13 +112,16 @@
 
     <section id="projects" class="section container" aria-labelledby="projects-title">
       <h2 id="projects-title" data-i18n="projects.title">Projetos</h2>
-      <p class="section-intro" data-i18n="projects.intro">Trabalhos e experiências que estou a organizar e documentar.</p>
+      <p class="section-intro" data-i18n="projects.intro">Experiência prática e trabalhos que estou a documentar.</p>
       <div id="projects-list" class="projects"></div>
       <noscript><p>Ativa o JavaScript para ver os projetos, ou visita <a href="https://github.com/SantiagoM-tech">o meu GitHub</a>.</p></noscript>
     </section>
 
     <section id="education" class="section container split" aria-labelledby="education-title">
-      <h2 id="education-title" data-i18n="education.title">Formação</h2>
+      <div>
+        <h2 id="education-title" data-i18n="education.title">Formação</h2>
+        <p class="section-intro" data-i18n="education.intro">O meu percurso atual.</p>
+      </div>
       <article class="education reveal">
         <p class="badge" data-i18n="education.status">Em curso</p>
         <h3 data-i18n="education.course">Técnico de Gestão de Equipamentos Informáticos (TGEI)</h3>
@@ -120,10 +129,18 @@
       </article>
     </section>
 
+    <section id="soft-skills" class="section container" aria-labelledby="soft-title">
+      <h2 id="soft-title" data-i18n="soft.title">Competências pessoais</h2>
+      <p class="section-intro" data-i18n="soft.intro">A forma como trabalho com os outros e encaro os desafios.</p>
+      <ul id="soft-list" class="soft reveal"></ul>
+    </section>
+
     <section id="contact" class="section container split" aria-labelledby="contact-title">
-      <h2 id="contact-title" data-i18n="contact.title">Contacto</h2>
-      <div class="reveal">
+      <div>
+        <h2 id="contact-title" data-i18n="contact.title">Contacto</h2>
         <p class="section-intro" data-i18n="contact.intro">Tens uma oportunidade, uma pergunta ou uma ideia para um projeto? Fala comigo.</p>
+      </div>
+      <div class="reveal">
         <ul class="contacts" data-contacts="full"></ul>
       </div>
     </section>

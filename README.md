@@ -28,9 +28,8 @@ Portfólio pessoal de Santiago Martins, estudante de Técnico de Gestão de Equi
     ├── favicon.svg
     └── projects/       Imagens dos projetos
         ├── portugol.svg
-        ├── linux.svg
         ├── qucs.svg
-        └── drone.svg
+        └── virtual-machines.svg
 ```
 
 ## Executar localmente
@@ -79,7 +78,8 @@ git push
 |---|---|
 | Email e LinkedIn | `CONTACTS` em `js/config.js` (vazio = escondido) |
 | Projetos, estado e link do repositório | `PROJECTS` em `js/config.js` |
-| Competências e ferramentas | `SKILLS` em `js/config.js` |
+| Competências técnicas e ferramentas | `SKILLS` em `js/config.js` |
+| Competências pessoais | `SOFT_SKILLS` em `js/config.js` |
 | Textos da página | `js/i18n.js` **e** o texto correspondente em `index.html` |
 | Cores | variáveis no topo de `css/style.css` |
 

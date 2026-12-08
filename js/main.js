@@ -26,11 +26,11 @@ function tagList(items) {
 function renderSkills(lang) {
   const t = TRANSLATIONS[lang];
   const items = SKILLS.map((skill) => {
-    const item = el("li", "skill");
+    const item = el("li", skill.featured ? "skill featured" : "skill");
     const title = el("h3");
-    const dot = el("span", skill.project ? "dot dot-project" : "dot");
+    const dot = el("span", skill.featured ? "dot dot-featured" : "dot");
     dot.setAttribute("role", "img");
-    dot.setAttribute("aria-label", t[skill.project ? "skills.withProject" : "skills.interest"]);
+    dot.setAttribute("aria-label", t[skill.featured ? "skills.featured" : "skills.other"]);
     title.append(dot, skill.name[lang]);
 
     const body = el("div");
@@ -46,7 +46,7 @@ function renderSkills(lang) {
 function renderProjects(lang) {
   const t = TRANSLATIONS[lang];
   const cards = PROJECTS.map((project) => {
-    const card = el("article", "project");
+    const card = el("article", project.wide ? "project wide" : "project");
 
     const image = el("img");
     image.src = project.image;
@@ -61,7 +61,7 @@ function renderProjects(lang) {
       el("span", "badge", t[`status.${project.status}`]),
       project.repo
         ? externalLink(project.repo, t["projects.repo"])
-        : el("span", "muted", t["projects.soon"])
+        : el("span", "muted", project.status === "practice" ? "" : t["projects.soon"])
     );
     body.append(el("h3", "", project.name[lang]), el("p", "", project.text[lang]), tagList(project.tech), footer);
 
@@ -69,6 +69,15 @@ function renderProjects(lang) {
     return card;
   });
   document.getElementById("projects-list").replaceChildren(...cards);
+}
+
+function renderSoftSkills(lang) {
+  const items = SOFT_SKILLS.map((skill) => {
+    const item = el("li");
+    item.append(el("h3", "", skill.name[lang]), el("p", "", skill.text[lang]));
+    return item;
+  });
+  document.getElementById("soft-list").replaceChildren(...items);
 }
 
 function renderContacts() {
@@ -111,6 +120,7 @@ function setLanguage(lang) {
 
   renderSkills(lang);
   renderProjects(lang);
+  renderSoftSkills(lang);
 
   // Guardar a escolha. Pode falhar em modo privado, daí o try.
   try { localStorage.setItem("lang", lang); } catch (error) { /* ignorar */ }
@@ -165,16 +175,19 @@ function setupObservers() {
   });
   reveals.forEach((node) => revealObserver.observe(node));
 
-  // Marca no menu a secção que está a meio do ecrã.
-  const sectionObserver = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      if (!entry.isIntersecting) return;
-      nav.querySelectorAll("a").forEach((link) => {
-        link.setAttribute("aria-current", String(link.hash === `#${entry.target.id}`));
-      });
-    });
-  }, { rootMargin: "-45% 0px -50% 0px" });
-  document.querySelectorAll("main > section").forEach((section) => sectionObserver.observe(section));
+}
+
+// Marca no menu a secção atual.
+function updateActiveLink() {
+  const sections = [...document.querySelectorAll("main > section")];
+  const atBottom = window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 2;
+  const current = atBottom
+    ? sections[sections.length - 1]
+    : sections.filter((section) => section.getBoundingClientRect().top <= window.innerHeight * 0.4).pop() || sections[0];
+
+  nav.querySelectorAll("a").forEach((link) => {
+    link.setAttribute("aria-current", String(link.hash === `#${current.id}`));
+  });
 }
 
 /* ---------- Arranque ---------- */
@@ -182,3 +195,5 @@ document.getElementById("year").textContent = new Date().getFullYear();
 renderContacts();
 setLanguage(savedLanguage());
 setupObservers();
+updateActiveLink();
+window.addEventListener("scroll", updateActiveLink, { passive: true });
